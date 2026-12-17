@@ -6,6 +6,6 @@ I build clean, **offline & achievement-friendly** add-ons for **Minecraft Bedroc
 - **Aurora AI Companion (`v1.0.0 Beta`)** — In-game assistant for Minecraft Bedrock 1.21+ featuring quick chat, keyword guide, 32-block entity radar, waypoints, Nether portal calculator, and equipment inspector.
 
 ### Links
-- Official Website: **
+- Official Website: *https://auroranetdev.github.io/aurora-net/*
 - Downloads: CurseForge • MCPEDL • Modrinth **
 
