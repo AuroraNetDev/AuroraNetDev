@@ -1,4 +1,4 @@
-# Hi, I'm Aurora Net 👋
+Hi, I'm Aurora Net
 
 I build clean, **offline & achievement-friendly** add-ons for **Minecraft Bedrock** and lightweight web tools.
 
